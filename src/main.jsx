@@ -9,11 +9,13 @@ import {
 } from 'lucide-react';
 import './styles.css';
 
+const baseUrl = import.meta.env.BASE_URL;
+
 const links = {
   github: 'https://github.com/Omkar19960',
   linkedin: 'https://www.linkedin.com/in/omkar-mortale-a2021b374/',
   email: 'mailto:omkarmortale29@gmail.com',
-  resume: '/assets/Omkar_Mortale_Resume.pdf'
+  resume: `${baseUrl}assets/Omkar_Mortale_Resume.pdf`
 };
 
 const projects = [
@@ -144,7 +146,7 @@ function App() {
 
         <motion.div className="hero-visual" initial={{opacity:0,scale:.94}} animate={{opacity:1,scale:1}} transition={{duration:.85,delay:.2}}>
           <div className="visual-index">FIG. 01 <span>HUMAN × MACHINE</span></div>
-          <div className="portrait-frame"><div className="portrait-backdrop"/><img src="/assets/omkar-profile.jpg" alt="Omkar Mortale"/><div className="portrait-scan"/></div>
+          <div className="portrait-frame"><div className="portrait-backdrop"/><img src={`${baseUrl}assets/omkar-profile.jpg`} alt="Omkar Mortale"/><div className="portrait-scan"/></div>
           <div className="portrait-caption"><span className="caption-mark">OM</span><span><b>Omkar Mortale</b><small>DATA SCIENCE · MACHINE LEARNING · AI</small></span><ArrowUpRight size={17}/></div>
           <div className="orbit orbit-one"/><div className="orbit orbit-two"/>
           <div className="float-note note-a"><span className="note-icon"><BrainCircuit size={15}/></span><span>MODEL THINKING<small>From data to prediction</small></span></div>
@@ -215,8 +217,8 @@ function App() {
 
       <section className="section container" id="credentials"><SectionHead number="05" label="CERTIFICATIONS" title={<>Learning, assessed<br/><em>and recognised.</em></>} note="Open a credential to view the original certificate document." />
         <div className="credential-grid">
-          <a className="credential-card" href="/assets/ExcelR_Data_Science_Certificate.pdf" target="_blank" rel="noreferrer"><div className="credential-icon"><Award/></div><div className="credential-number">CREDENTIAL / 01</div><h3>Data Science Programme</h3><p>Certificate of Excellence · ExcelR</p><div className="credential-bottom"><span>17 AUG 2026</span><b>VIEW CERTIFICATE <ArrowUpRight size={14}/></b></div></a>
-          <a className="credential-card credential-gold" href="/assets/NASSCOM_Data_Science_Gold_Certificate.pdf" target="_blank" rel="noreferrer"><div className="credential-icon"><Award/></div><div className="credential-number">CREDENTIAL / 02</div><h3>Masters Program in Data Science</h3><p>NASSCOM / FutureSkills Prime · Gold Category</p><div className="credential-bottom"><span>77% · 18 SEP 2026</span><b>VIEW CERTIFICATE <ArrowUpRight size={14}/></b></div></a>
+          <a className="credential-card" href={`${baseUrl}assets/ExcelR_Data_Science_Certificate.pdf`} target="_blank" rel="noreferrer"><div className="credential-icon"><Award/></div><div className="credential-number">CREDENTIAL / 01</div><h3>Data Science Programme</h3><p>Certificate of Excellence · ExcelR</p><div className="credential-bottom"><span>17 AUG 2026</span><b>VIEW CERTIFICATE <ArrowUpRight size={14}/></b></div></a>
+          <a className="credential-card credential-gold" href={`${baseUrl}assets/NASSCOM_Data_Science_Gold_Certificate.pdf`} target="_blank" rel="noreferrer"><div className="credential-icon"><Award/></div><div className="credential-number">CREDENTIAL / 02</div><h3>Masters Program in Data Science</h3><p>NASSCOM / FutureSkills Prime · Gold Category</p><div className="credential-bottom"><span>77% · 18 SEP 2026</span><b>VIEW CERTIFICATE <ArrowUpRight size={14}/></b></div></a>
         </div>
       </section>
 

@@ -13,6 +13,16 @@ A custom React + Vite portfolio with a dark editorial visual direction, responsi
 
 Run `npm run build`. Vite creates the production website in `dist/`.
 
+## Deploy to GitHub Pages
+
+The repository deploys automatically through `.github/workflows/deploy.yml` whenever `main` is updated.
+
+1. In the GitHub repository, open **Settings → Pages**.
+2. Set **Source** to **GitHub Actions**.
+3. Commit and push this project to `main`.
+
+The public URL will be: `https://omkar19960.github.io/omkar_portfolio/`
+
 ## Deploy to Vercel
 
 Import this repository into Vercel and use:
